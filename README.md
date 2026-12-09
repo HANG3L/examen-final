@@ -1,6 +1,6 @@
 # 🎫 HelpDesk AI — Enrutador Inteligente de Tickets
 
-### 🚀 App desplegada: **[https://PEGAR-AQUI-TU-LINK.streamlit.app](https://PEGAR-AQUI-TU-LINK.streamlit.app)**
+### 🚀 App desplegada: **[https://examen-final-angel-rivera.streamlit.app/](https://examen-final-angel-rivera.streamlit.app/)**
 
 Examen práctico de **Computación en la Nube** — Opción B: Procesamiento de Lenguaje Natural (NLP).
 
