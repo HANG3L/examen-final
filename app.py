@@ -149,6 +149,12 @@ if "historial" not in st.session_state:
 with st.sidebar:
     st.header("🎫 HelpDesk AI")
     st.write("Enrutador inteligente de tickets de soporte bancario.")
+    st.markdown(
+        "**Estudiante:** Angel Manuel Rivera Barahona  \n"
+        "**Cuenta:** 202330010471  \n"
+        "**Clase:** Computación en la Nube — Ing. Asalia Zavala"
+    )
+    st.divider()
     st.metric("Accuracy del modelo (prueba)", f"{config['accuracy_test'] * 100:.1f}%")
     st.caption(config.get("dataset", ""))
     st.subheader("SLA por prioridad")
@@ -244,3 +250,7 @@ with tab_hist:
         st.dataframe(pd.DataFrame(st.session_state.historial), use_container_width=True)
     else:
         st.write("Aún no has clasificado tickets en esta sesión.")
+
+st.divider()
+st.caption("HelpDesk AI · Angel Manuel Rivera Barahona · Cuenta 202330010471 · "
+           "Computación en la Nube — UTH")
