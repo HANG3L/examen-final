@@ -1,0 +1,475 @@
+{
+  "max_len": 40,
+  "max_tokens": 10000,
+  "clases": [
+    "Refund_not_showing_up",
+    "activate_my_card",
+    "age_limit",
+    "apple_pay_or_google_pay",
+    "atm_support",
+    "automatic_top_up",
+    "balance_not_updated_after_bank_transfer",
+    "balance_not_updated_after_cheque_or_cash_deposit",
+    "beneficiary_not_allowed",
+    "cancel_transfer",
+    "card_about_to_expire",
+    "card_acceptance",
+    "card_arrival",
+    "card_delivery_estimate",
+    "card_linking",
+    "card_not_working",
+    "card_payment_fee_charged",
+    "card_payment_not_recognised",
+    "card_payment_wrong_exchange_rate",
+    "card_swallowed",
+    "cash_withdrawal_charge",
+    "cash_withdrawal_not_recognised",
+    "change_pin",
+    "compromised_card",
+    "contactless_not_working",
+    "country_support",
+    "declined_card_payment",
+    "declined_cash_withdrawal",
+    "declined_transfer",
+    "direct_debit_payment_not_recognised",
+    "disposable_card_limits",
+    "edit_personal_details",
+    "exchange_charge",
+    "exchange_rate",
+    "exchange_via_app",
+    "extra_charge_on_statement",
+    "failed_transfer",
+    "fiat_currency_support",
+    "get_disposable_virtual_card",
+    "get_physical_card",
+    "getting_spare_card",
+    "getting_virtual_card",
+    "lost_or_stolen_card",
+    "lost_or_stolen_phone",
+    "order_physical_card",
+    "passcode_forgotten",
+    "pending_card_payment",
+    "pending_cash_withdrawal",
+    "pending_top_up",
+    "pending_transfer",
+    "pin_blocked",
+    "receiving_money",
+    "request_refund",
+    "reverted_card_payment?",
+    "supported_cards_and_currencies",
+    "terminate_account",
+    "top_up_by_bank_transfer_charge",
+    "top_up_by_card_charge",
+    "top_up_by_cash_or_cheque",
+    "top_up_failed",
+    "top_up_limits",
+    "top_up_reverted",
+    "topping_up_by_card",
+    "transaction_charged_twice",
+    "transfer_fee_charged",
+    "transfer_into_account",
+    "transfer_not_received_by_recipient",
+    "transfer_timing",
+    "unable_to_verify_identity",
+    "verify_my_identity",
+    "verify_source_of_funds",
+    "verify_top_up",
+    "virtual_card_not_working",
+    "visa_or_mastercard",
+    "why_verify_identity",
+    "wrong_amount_of_cash_received",
+    "wrong_exchange_rate_for_cash_withdrawal"
+  ],
+  "enrutamiento": {
+    "Refund_not_showing_up": {
+      "departamento": "Facturación y Cargos",
+      "prioridad": "Media"
+    },
+    "activate_my_card": {
+      "departamento": "Soporte de Tarjetas",
+      "prioridad": "Baja"
+    },
+    "age_limit": {
+      "departamento": "Cuenta y Verificación",
+      "prioridad": "Baja"
+    },
+    "apple_pay_or_google_pay": {
+      "departamento": "Soporte de Tarjetas",
+      "prioridad": "Baja"
+    },
+    "atm_support": {
+      "departamento": "Soporte de Tarjetas",
+      "prioridad": "Baja"
+    },
+    "automatic_top_up": {
+      "departamento": "Pagos y Transferencias",
+      "prioridad": "Baja"
+    },
+    "balance_not_updated_after_bank_transfer": {
+      "departamento": "Pagos y Transferencias",
+      "prioridad": "Media"
+    },
+    "balance_not_updated_after_cheque_or_cash_deposit": {
+      "departamento": "Pagos y Transferencias",
+      "prioridad": "Media"
+    },
+    "beneficiary_not_allowed": {
+      "departamento": "Pagos y Transferencias",
+      "prioridad": "Baja"
+    },
+    "cancel_transfer": {
+      "departamento": "Cancelaciones",
+      "prioridad": "Media"
+    },
+    "card_about_to_expire": {
+      "departamento": "Soporte de Tarjetas",
+      "prioridad": "Baja"
+    },
+    "card_acceptance": {
+      "departamento": "Soporte de Tarjetas",
+      "prioridad": "Baja"
+    },
+    "card_arrival": {
+      "departamento": "Soporte de Tarjetas",
+      "prioridad": "Baja"
+    },
+    "card_delivery_estimate": {
+      "departamento": "Soporte de Tarjetas",
+      "prioridad": "Baja"
+    },
+    "card_linking": {
+      "departamento": "Soporte de Tarjetas",
+      "prioridad": "Baja"
+    },
+    "card_not_working": {
+      "departamento": "Soporte de Tarjetas",
+      "prioridad": "Alta"
+    },
+    "card_payment_fee_charged": {
+      "departamento": "Facturación y Cargos",
+      "prioridad": "Baja"
+    },
+    "card_payment_not_recognised": {
+      "departamento": "Seguridad y Fraude",
+      "prioridad": "Urgente"
+    },
+    "card_payment_wrong_exchange_rate": {
+      "departamento": "Facturación y Cargos",
+      "prioridad": "Baja"
+    },
+    "card_swallowed": {
+      "departamento": "Seguridad y Fraude",
+      "prioridad": "Urgente"
+    },
+    "cash_withdrawal_charge": {
+      "departamento": "Facturación y Cargos",
+      "prioridad": "Baja"
+    },
+    "cash_withdrawal_not_recognised": {
+      "departamento": "Seguridad y Fraude",
+      "prioridad": "Urgente"
+    },
+    "change_pin": {
+      "departamento": "Soporte de Tarjetas",
+      "prioridad": "Baja"
+    },
+    "compromised_card": {
+      "departamento": "Seguridad y Fraude",
+      "prioridad": "Urgente"
+    },
+    "contactless_not_working": {
+      "departamento": "Soporte de Tarjetas",
+      "prioridad": "Alta"
+    },
+    "country_support": {
+      "departamento": "Cuenta y Verificación",
+      "prioridad": "Baja"
+    },
+    "declined_card_payment": {
+      "departamento": "Soporte de Tarjetas",
+      "prioridad": "Alta"
+    },
+    "declined_cash_withdrawal": {
+      "departamento": "Pagos y Transferencias",
+      "prioridad": "Alta"
+    },
+    "declined_transfer": {
+      "departamento": "Pagos y Transferencias",
+      "prioridad": "Alta"
+    },
+    "direct_debit_payment_not_recognised": {
+      "departamento": "Seguridad y Fraude",
+      "prioridad": "Urgente"
+    },
+    "disposable_card_limits": {
+      "departamento": "Soporte de Tarjetas",
+      "prioridad": "Baja"
+    },
+    "edit_personal_details": {
+      "departamento": "Cuenta y Verificación",
+      "prioridad": "Baja"
+    },
+    "exchange_charge": {
+      "departamento": "Facturación y Cargos",
+      "prioridad": "Baja"
+    },
+    "exchange_rate": {
+      "departamento": "Facturación y Cargos",
+      "prioridad": "Baja"
+    },
+    "exchange_via_app": {
+      "departamento": "Facturación y Cargos",
+      "prioridad": "Baja"
+    },
+    "extra_charge_on_statement": {
+      "departamento": "Facturación y Cargos",
+      "prioridad": "Baja"
+    },
+    "failed_transfer": {
+      "departamento": "Pagos y Transferencias",
+      "prioridad": "Alta"
+    },
+    "fiat_currency_support": {
+      "departamento": "Cuenta y Verificación",
+      "prioridad": "Baja"
+    },
+    "get_disposable_virtual_card": {
+      "departamento": "Soporte de Tarjetas",
+      "prioridad": "Baja"
+    },
+    "get_physical_card": {
+      "departamento": "Soporte de Tarjetas",
+      "prioridad": "Baja"
+    },
+    "getting_spare_card": {
+      "departamento": "Soporte de Tarjetas",
+      "prioridad": "Baja"
+    },
+    "getting_virtual_card": {
+      "departamento": "Soporte de Tarjetas",
+      "prioridad": "Baja"
+    },
+    "lost_or_stolen_card": {
+      "departamento": "Seguridad y Fraude",
+      "prioridad": "Urgente"
+    },
+    "lost_or_stolen_phone": {
+      "departamento": "Seguridad y Fraude",
+      "prioridad": "Urgente"
+    },
+    "order_physical_card": {
+      "departamento": "Soporte de Tarjetas",
+      "prioridad": "Baja"
+    },
+    "passcode_forgotten": {
+      "departamento": "Cuenta y Verificación",
+      "prioridad": "Baja"
+    },
+    "pending_card_payment": {
+      "departamento": "Pagos y Transferencias",
+      "prioridad": "Media"
+    },
+    "pending_cash_withdrawal": {
+      "departamento": "Pagos y Transferencias",
+      "prioridad": "Media"
+    },
+    "pending_top_up": {
+      "departamento": "Pagos y Transferencias",
+      "prioridad": "Media"
+    },
+    "pending_transfer": {
+      "departamento": "Pagos y Transferencias",
+      "prioridad": "Media"
+    },
+    "pin_blocked": {
+      "departamento": "Soporte de Tarjetas",
+      "prioridad": "Alta"
+    },
+    "receiving_money": {
+      "departamento": "Pagos y Transferencias",
+      "prioridad": "Baja"
+    },
+    "request_refund": {
+      "departamento": "Facturación y Cargos",
+      "prioridad": "Media"
+    },
+    "reverted_card_payment?": {
+      "departamento": "Pagos y Transferencias",
+      "prioridad": "Alta"
+    },
+    "supported_cards_and_currencies": {
+      "departamento": "Cuenta y Verificación",
+      "prioridad": "Baja"
+    },
+    "terminate_account": {
+      "departamento": "Cancelaciones",
+      "prioridad": "Alta"
+    },
+    "top_up_by_bank_transfer_charge": {
+      "departamento": "Facturación y Cargos",
+      "prioridad": "Baja"
+    },
+    "top_up_by_card_charge": {
+      "departamento": "Facturación y Cargos",
+      "prioridad": "Baja"
+    },
+    "top_up_by_cash_or_cheque": {
+      "departamento": "Pagos y Transferencias",
+      "prioridad": "Baja"
+    },
+    "top_up_failed": {
+      "departamento": "Pagos y Transferencias",
+      "prioridad": "Alta"
+    },
+    "top_up_limits": {
+      "departamento": "Pagos y Transferencias",
+      "prioridad": "Baja"
+    },
+    "top_up_reverted": {
+      "departamento": "Pagos y Transferencias",
+      "prioridad": "Alta"
+    },
+    "topping_up_by_card": {
+      "departamento": "Pagos y Transferencias",
+      "prioridad": "Baja"
+    },
+    "transaction_charged_twice": {
+      "departamento": "Facturación y Cargos",
+      "prioridad": "Alta"
+    },
+    "transfer_fee_charged": {
+      "departamento": "Facturación y Cargos",
+      "prioridad": "Baja"
+    },
+    "transfer_into_account": {
+      "departamento": "Pagos y Transferencias",
+      "prioridad": "Baja"
+    },
+    "transfer_not_received_by_recipient": {
+      "departamento": "Pagos y Transferencias",
+      "prioridad": "Alta"
+    },
+    "transfer_timing": {
+      "departamento": "Pagos y Transferencias",
+      "prioridad": "Baja"
+    },
+    "unable_to_verify_identity": {
+      "departamento": "Cuenta y Verificación",
+      "prioridad": "Alta"
+    },
+    "verify_my_identity": {
+      "departamento": "Cuenta y Verificación",
+      "prioridad": "Baja"
+    },
+    "verify_source_of_funds": {
+      "departamento": "Cuenta y Verificación",
+      "prioridad": "Baja"
+    },
+    "verify_top_up": {
+      "departamento": "Cuenta y Verificación",
+      "prioridad": "Baja"
+    },
+    "virtual_card_not_working": {
+      "departamento": "Soporte de Tarjetas",
+      "prioridad": "Alta"
+    },
+    "visa_or_mastercard": {
+      "departamento": "Soporte de Tarjetas",
+      "prioridad": "Baja"
+    },
+    "why_verify_identity": {
+      "departamento": "Cuenta y Verificación",
+      "prioridad": "Baja"
+    },
+    "wrong_amount_of_cash_received": {
+      "departamento": "Facturación y Cargos",
+      "prioridad": "Alta"
+    },
+    "wrong_exchange_rate_for_cash_withdrawal": {
+      "departamento": "Facturación y Cargos",
+      "prioridad": "Baja"
+    }
+  },
+  "accuracy_test": 0.8287,
+  "dataset": "Banking77 (PolyAI) traducido al español - 13k tickets, 77 intenciones",
+  "nombres_es": {
+    "Refund_not_showing_up": "Reembolso no aparece",
+    "activate_my_card": "Activar mi tarjeta",
+    "age_limit": "límite de edad",
+    "apple_pay_or_google_pay": "Apple Pay o Google Pay",
+    "atm_support": "Soporte de cajeros automáticos",
+    "automatic_top_up": "recarga automática",
+    "balance_not_updated_after_bank_transfer": "saldo no actualizado después de la transferencia bancaria",
+    "balance_not_updated_after_cheque_or_cash_deposit": "saldo no actualizado después de cheque o depósito en efectivo",
+    "beneficiary_not_allowed": "beneficiario no autorizado",
+    "cancel_transfer": "cancelar transferencia",
+    "card_about_to_expire": "tarjeta a punto de expirar",
+    "card_acceptance": "aceptación de la tarjeta",
+    "card_arrival": "llegada de la tarjeta",
+    "card_delivery_estimate": "Estimación de entrega de tarjetas",
+    "card_linking": "enlace de tarjeta",
+    "card_not_working": "tarjeta no funciona",
+    "card_payment_fee_charged": "Comisión por pago con tarjeta",
+    "card_payment_not_recognised": "Pago con tarjeta no reconocido",
+    "card_payment_wrong_exchange_rate": "tipo de cambio incorrecto de pago con tarjeta",
+    "card_swallowed": "Tarjeta retenida por el cajero",
+    "cash_withdrawal_charge": "Cargo por retiro de efectivo",
+    "cash_withdrawal_not_recognised": "retirada de efectivo no reconocida",
+    "change_pin": "cambiar el pin",
+    "compromised_card": "tarjeta comprometida",
+    "contactless_not_working": "Pago sin contacto no funciona",
+    "country_support": "Países disponibles",
+    "declined_card_payment": "pago de tarjeta rechazado",
+    "declined_cash_withdrawal": "Retiro de efectivo rechazado",
+    "declined_transfer": "transferencia denegada",
+    "direct_debit_payment_not_recognised": "Pago adeudo domiciliado no reconocido",
+    "disposable_card_limits": "límites de tarjetas desechables",
+    "edit_personal_details": "editar los datos personales",
+    "exchange_charge": "Cargo por cambio de divisas",
+    "exchange_rate": "tipo de cambio",
+    "exchange_via_app": "Cambio de divisas en la app",
+    "extra_charge_on_statement": "Cargo extra en el estado de cuenta",
+    "failed_transfer": "transferencia fallida",
+    "fiat_currency_support": "Monedas fiat disponibles",
+    "get_disposable_virtual_card": "obtener tarjeta virtual desechable",
+    "get_physical_card": "obtener tarjeta física",
+    "getting_spare_card": "conseguir una tarjeta de repuesto",
+    "getting_virtual_card": "obtener una tarjeta virtual",
+    "lost_or_stolen_card": "Tarjeta perdida o robada",
+    "lost_or_stolen_phone": "teléfono perdido o robado",
+    "order_physical_card": "Pedir tarjeta física",
+    "passcode_forgotten": "Contraseña olvidada",
+    "pending_card_payment": "pago pendiente de tarjeta",
+    "pending_cash_withdrawal": "Retiro de efectivo pendiente",
+    "pending_top_up": "Recarga pendiente",
+    "pending_transfer": "Transferencia pendiente",
+    "pin_blocked": "pin bloqueado",
+    "receiving_money": "recibir dinero",
+    "request_refund": "Solicitud de reembolso",
+    "reverted_card_payment?": "pago de tarjeta revertido",
+    "supported_cards_and_currencies": "tarjetas y monedas compatibles",
+    "terminate_account": "cancelar cuenta",
+    "top_up_by_bank_transfer_charge": "Cargo por recarga con transferencia",
+    "top_up_by_card_charge": "Cargo por recarga con tarjeta",
+    "top_up_by_cash_or_cheque": "recarga por dinero en efectivo o cheque",
+    "top_up_failed": "Recarga fallida",
+    "top_up_limits": "límites de recarga",
+    "top_up_reverted": "Recarga revertida",
+    "topping_up_by_card": "Recargar con tarjeta",
+    "transaction_charged_twice": "transacción cargada dos veces",
+    "transfer_fee_charged": "Comisión por transferencia",
+    "transfer_into_account": "transferencia a cuenta",
+    "transfer_not_received_by_recipient": "Transferencia no recibida por el destinatario",
+    "transfer_timing": "Tiempo de una transferencia",
+    "unable_to_verify_identity": "no se puede verificar la identidad",
+    "verify_my_identity": "verificar mi identidad",
+    "verify_source_of_funds": "verificar la fuente de fondos",
+    "verify_top_up": "verificar la recarga",
+    "virtual_card_not_working": "tarjeta virtual no funciona",
+    "visa_or_mastercard": "Visa o Mastercard",
+    "why_verify_identity": "por qué verificar la identidad",
+    "wrong_amount_of_cash_received": "cantidad incorrecta de efectivo recibida",
+    "wrong_exchange_rate_for_cash_withdrawal": "tipo de cambio incorrecto para la retirada de efectivo"
+  },
+  "tensorflow_version": "2.21.0"
+}
