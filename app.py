@@ -6,7 +6,7 @@ prioridad y SLA, y genera una respuesta sugerida lista para enviar.
 import json
 import re
 import unicodedata
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 
 import numpy as np
 import pandas as pd
@@ -15,6 +15,7 @@ import tensorflow as tf
 
 st.set_page_config(page_title="HelpDesk AI", page_icon="🎫", layout="wide")
 
+HORA_HONDURAS = timezone(timedelta(hours=-6), "CST")  # Honduras: UTC-6, sin horario de verano
 UMBRAL_CONFIANZA = 0.40  # por debajo de esto el ticket va a revisión manual
 
 SLA_HORAS = {"Urgente": 1, "Alta": 4, "Media": 24, "Baja": 48}
@@ -180,14 +181,14 @@ with tab_uno:
     with col_b:
         nombre = st.text_input("Nombre del cliente", value="")
         st.write("")
-        enviar = st.button("Clasificar ticket", type="primary", use_container_width=True)
+        enviar = st.button("Clasificar ticket", type="primary", width="stretch")
 
     if enviar:
         if not texto.strip():
             st.warning("Escribe el texto del ticket primero.")
         else:
             r = clasificar([texto], modelo, palabra_a_id, config)[0]
-            ahora = datetime.now()
+            ahora = datetime.now(HORA_HONDURAS)
             r["ticket_id"] = f"TCK-{ahora:%Y%m%d-%H%M%S}"
             r["vence"] = ahora + timedelta(hours=SLA_HORAS[r["prioridad"]])
             r["respuesta"] = respuesta_sugerida(r, nombre, r["ticket_id"])
@@ -202,11 +203,13 @@ with tab_uno:
     r = st.session_state.get("ultimo")
     if r:
         ticket_id, vence = r["ticket_id"], r["vence"]
-        c1, c2, c3, c4 = st.columns(4)
-        c1.metric("Departamento", r["departamento"])
-        c2.metric("Prioridad", f"{COLOR_PRIORIDAD[r['prioridad']]} {r['prioridad']}")
-        c3.metric("Motivo detectado", legible(r["intencion"]))
-        c4.metric("Confianza", f"{r['confianza'] * 100:.1f}%")
+        with st.container(border=True):
+            fila1 = st.columns(2)
+            fila1[0].markdown(f"**Departamento**  \n### {r['departamento']}")
+            fila1[1].markdown(f"**Prioridad**  \n### {COLOR_PRIORIDAD[r['prioridad']]} {r['prioridad']}")
+            fila2 = st.columns(2)
+            fila2[0].markdown(f"**Motivo detectado**  \n### {legible(r['intencion'])}")
+            fila2[1].markdown(f"**Confianza del modelo**  \n### {r['confianza'] * 100:.1f}%")
 
         if r["departamento"] == "Revisión manual":
             st.warning("Confianza baja: el ticket se envía a revisión manual por un agente.")
@@ -240,14 +243,14 @@ with tab_lote:
             datos["departamento"] = [r["departamento"] for r in res]
             datos["prioridad"] = [r["prioridad"] for r in res]
             datos["confianza"] = [round(r["confianza"], 3) for r in res]
-            st.dataframe(datos, use_container_width=True)
+            st.dataframe(datos, width="stretch")
             st.bar_chart(datos["departamento"].value_counts())
             st.download_button("Descargar resultados (.csv)", datos.to_csv(index=False),
                                file_name="tickets_enrutados.csv")
 
 with tab_hist:
     if st.session_state.historial:
-        st.dataframe(pd.DataFrame(st.session_state.historial), use_container_width=True)
+        st.dataframe(pd.DataFrame(st.session_state.historial), width="stretch")
     else:
         st.write("Aún no has clasificado tickets en esta sesión.")
 
